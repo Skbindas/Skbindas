@@ -14,6 +14,8 @@
 
 I'm **Suhaib Choudhary**, an AI-assisted product builder focused on turning new technical capabilities into useful software.
 
+I also build open source 3D tools in Rust. My current projects cover character creation, motion and rendering. The [Elnavix project collection](https://elnavix.online/products/#rust) includes build steps and sample output.
+
 I work across **AI products, browser automation, Chrome extensions, developer tools, and practical web/software experiments**. My workflow is simple:
 
 > **Spot a new capability → find a painful workflow → prototype fast → test it → ship what is useful.**
@@ -32,6 +34,16 @@ I care more about **useful products and real proof-of-work** than collecting ide
 
 ## Selected Work
 
+### Open source 3D tools in Rust
+
+| Project | Try it | Walkthrough |
+| --- | --- | --- |
+| [kimodo-rs](https://github.com/Skbindas/kimodo-rs) | Inspect a GLB skeleton, map bone names and test a motion clip. | [Inspect a rig](https://elnavix.online/guides/rust/inspect-glb-rig-and-bone-names/) |
+| [humanoit-rs](https://github.com/Skbindas/humanoit-rs) | Build a procedural character and export a GLB, an OBJ or measurements. | [Export a character](https://elnavix.online/guides/rust/export-3d-character-glb-obj/) |
+| [pocket3d-rs](https://github.com/Skbindas/pocket3d-rs) | Model a scene in a `.pipe` file, check its geometry and render a still. | [Render a scene](https://elnavix.online/guides/rust/render-pipe-scene-to-png/) |
+
+[All nine Rust tutorials on Elnavix](https://elnavix.online/guides/#rust)
+
 ### 🚀 Products & Projects I Own
 
 **[Sora2 Proxy](https://github.com/Skbindas/sora2-proxy)**  
@@ -45,7 +57,7 @@ An interactive Hinglish AI voice companion with Gemini Live, multimodal camera i
 **[Chrome Extension Source Viewer X-Ray](https://chromewebstore.google.com/detail/chrome-extension-source-v/nledhfbphidedaellagppnninbannncf)**  
 Browser tooling for inspecting Chrome extension sources.
 
-**[Biliflow — Bilibili Video Downloader](https://chromewebstore.google.com/detail/biliflow-bilibili-video-d/pjgpelnlelhdnphpdgfgmmdfjiaifodo)**  
+**[BiliFlow — Bilibili Video Downloader](https://chromewebstore.google.com/detail/biliflow-bilibili-video-d/pjgpelnlelhdnphpdgfgmmdfjiaifodo)**  
 A Chrome extension focused on downloading Bilibili videos.
 
 > Some public repositories on my account are forks or experiments. I keep that distinction explicit rather than presenting every repository as original work.
